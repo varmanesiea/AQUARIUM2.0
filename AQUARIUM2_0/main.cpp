@@ -11,8 +11,8 @@
 #include <ESPAsyncWebServer.h>
 #include <ArduinoJson.h>
 
-const char* SSID = "YOUR_WIFI_SSID";
-const char* PASS = "YOUR_WIFI_PASSWORD";
+const char* SSID = "Aquarium-ESIEA";
+const char* PASS = "esiea2026";
 
 #define SDA_PIN 21
 #define SCL_PIN 22
